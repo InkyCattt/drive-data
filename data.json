@@ -2,6 +2,18 @@
   [
     {
       "movies": {
+        "title": "Why Do Ghouls Fall In Love",
+        "thumbnail": "https://static.wikia.nocookie.net/monsterhigh/images/7/77/Monster_High_Why_Do_Ghouls_Fall_in_Love_DVD_Cover.jpg/revision/latest/scale-to-width-down/1000?cb=20160904172848",
+        "video": "https://drive.google.com/file/d/1oYaDxwxN_X1y6Hesx8YkhZQbBieiQ18M/preview",
+        "description": "Why Do Ghouls Fall in Love? (2012) follows Draculaura as she prepares to celebrate her 1,600th birthday, only to have her past resurface when her former boyfriend Valentine returns, threatening her relationship with Clawd and turning her birthday into a romantic nightmare.",
+        "rating": "4.5",
+        "genre": "Family/Fantasy/Romance",
+        "year": "2012",
+        "ageRating": "TV-U7"
+      }
+    },
+    {
+      "movies": {
         "title": "I Have a Crush on My Master~",
         "thumbnail": "https://files.catbox.moe/gv3ni0.png",
         "video": "https://drive.google.com/file/d/1_0S9bpLEYHT-hn3ELdkTy5vqtLkyjGrl/preview",
