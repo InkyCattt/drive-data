@@ -2,18 +2,6 @@
   [
     {
       "movies": {
-        "title": "Why Do Ghouls Fall In Love",
-        "thumbnail": "https://static.wikia.nocookie.net/monsterhigh/images/7/77/Monster_High_Why_Do_Ghouls_Fall_in_Love_DVD_Cover.jpg/revision/latest/scale-to-width-down/1000?cb=20160904172848",
-        "video": "https://drive.google.com/file/d/1oYaDxwxN_X1y6Hesx8YkhZQbBieiQ18M/preview",
-        "description": "Why Do Ghouls Fall in Love? (2012) follows Draculaura as she prepares to celebrate her 1,600th birthday, only to have her past resurface when her former boyfriend Valentine returns, threatening her relationship with Clawd and turning her birthday into a romantic nightmare.",
-        "rating": "4.5",
-        "genre": "Family/Fantasy/Romance",
-        "year": "2012",
-        "ageRating": "TV-U7"
-      }
-    },
-    {
-      "movies": {
         "title": "I Have a Crush on My Master~",
         "thumbnail": "https://files.catbox.moe/gv3ni0.png",
         "video": "https://drive.google.com/file/d/1_0S9bpLEYHT-hn3ELdkTy5vqtLkyjGrl/preview",
@@ -908,6 +896,30 @@
         "genre": "Musical/Comedy/Animated",
         "year": "1995",
         "ageRating": "G"
+      }
+    },
+    {
+      "movies": {
+        "title": "Why Do Ghouls Fall In Love",
+        "thumbnail": "https://m.media-amazon.com/images/S/pv-target-images/69eecbfd1103f74e9825bae3c8724fdc4fb79b995faa74c51d30202360498308.jpg",
+        "video": "https://drive.google.com/file/d/1oYaDxwxN_X1y6Hesx8YkhZQbBieiQ18M/preview",
+        "description": "Why Do Ghouls Fall in Love? (2012) follows Draculaura as she prepares to celebrate her 1,600th birthday, only to have her past resurface when her former boyfriend Valentine returns, threatening her relationship with Clawd and turning her birthday into a romantic nightmare.",
+        "rating": "4.5",
+        "genre": "Family/Fantasy/Romance",
+        "year": "2012",
+        "ageRating": "TV-Y7"
+      }
+    },
+    {
+      "movies": {
+        "title": "Scaris City Of Frights",
+        "thumbnail": "https://m.media-amazon.com/images/I/91HpFbFhnJL._AC_UF894,1000_QL80_.jpg",
+        "video": "https://drive.google.com/file/d/1DCWWztQ5uLS7Jr-VVD-RRB_IVHMn0Ku4/preview",
+        "description": "High: Scaris: City of Frights (2013) follows Clawdeen Wolf and her friends as they travel to the fashion capital of Scaris, France, where they explore the city, pursue their dreams, and uncover secrets while competing for a chance to become a famous fashion designer.",
+        "rating": "4.5",
+        "genre": "Family/Fantasy/Romance",
+        "year": "2013",
+        "ageRating": "TV-Y7"
       }
     }
   ],
